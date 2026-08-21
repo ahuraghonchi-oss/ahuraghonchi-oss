@@ -80,19 +80,7 @@ I also enjoy working with Photoshop and digital design.
 - 🟨 Advanced JavaScript
 - 🌐 Modern Web Development
 - 🎨 Advanced Graphic Design
-- 🚀 Building bigger projects
-
----
-
-📌 Featured Projects
-
-Here are some of my favorite projects:
-
-🔹 Project 1 — Your project description
-
-🔹 Project 2 — Your project description
-
-🔹 Project 3 — Your project description
+- 🚀 Building bigger 
 
 ---
 
